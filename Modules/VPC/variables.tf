@@ -1,0 +1,9 @@
+variable "org_name"             {}
+variable "env"                  {}
+variable "creationDate"         {}
+variable "vpc_cidr_block"       {}
+variable "public_subnet_cidr"   {}
+variable "availability_zone"    {}
+variable "private_subnet_cidr"  {}
+variable "database_subnet_cidr" {}
+variable "node_subnet_cidr"  {}
